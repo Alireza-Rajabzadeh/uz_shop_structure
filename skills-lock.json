@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "code-review": {
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "computedHash": "c3ef7469e69b54df33e0bc7a30a6a4b5d6efee148688202fdaa90e522cb20897",
+      "skillName": "code-review-and-quality",
+      "skillPath": "skills/code-review-and-quality/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
+    "html-artifacts": {
+      "commit": "e01e48583609e6ad349d97f91f368682cf659e1f",
+      "computedHash": "bc4364642a6fec79e1e6327567ed502865ea2399ccb4938e20ea6c35eaa70dd9",
+      "skillPath": "html-artifacts/SKILL.md",
+      "source": "joshuadavidthomas/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
